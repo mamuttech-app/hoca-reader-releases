@@ -1,0 +1,24 @@
+name: Hata bildirimi / Bug report
+description: Bir şey beklendiği gibi çalışmıyor / Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issue'lar herkese açıktır: kişisel belge, dosya, parola veya anahtar eklemeyin. / Issues are public: do not attach personal documents, passwords or keys."
+  - type: textarea
+    attributes:
+      label: Ne oldu? / What happened?
+      description: Yaptığınız adımlar, beklediğiniz ve gördüğünüz / Steps, expected and actual result
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Uygulama sürümü / App version
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Cihaz ve Android sürümü / Device and Android version
+  - type: input
+    attributes:
+      label: Dosya türü ve ses motoru / File type and speech engine
