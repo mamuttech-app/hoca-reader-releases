@@ -22,6 +22,10 @@ Telemetri ve analitik yoktur. Okuma ve seslendirme varsayılan kullanımda cihaz
 
 [Issues](../../issues/new/choose) bölümünden yaz. Issue'lar herkese açıktır: kişisel belge, dosya, parola veya anahtar ekleme.
 
+## İletişim
+
+[mamuttech.com](https://mamuttech.com) · info@mamuttech.com
+
 ---
 
 ## English
@@ -31,3 +35,5 @@ Offline-first text-to-speech reader for text, PDF, EPUB, DOCX/ODT and web pages.
 No telemetry or analytics. Reading and speech run on the device by default; the network is used when you open a web address or choose a remote speech server, and your device's speech engine has its own privacy policy.
 
 [Report a problem](../../issues/new/choose). Issues are public: do not attach personal documents, passwords or keys.
+
+Contact: [mamuttech.com](https://mamuttech.com) · info@mamuttech.com
