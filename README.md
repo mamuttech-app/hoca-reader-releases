@@ -6,7 +6,7 @@ Bu depo **sürüm dosyaları ve geri bildirim** içindir; kaynak kodu içermez.
 
 ## İndirme
 
-Android APK'ları [Releases](../../releases) sayfasında yayımlanır. İlk herkese açık sürüm hazırlanıyor.
+Android APK'ları [Releases](../../releases) sayfasında yayımlanır.
 
 Android 8.0 veya üstü gerekir. Çoğu telefon için `arm64` dosyasını seç.
 
@@ -30,7 +30,7 @@ Telemetri ve analitik yoktur. Okuma ve seslendirme varsayılan kullanımda cihaz
 
 ## English
 
-Offline-first text-to-speech reader for text, PDF, EPUB, DOCX/ODT and web pages. This repository holds **releases and feedback** only, not source code. Android APKs will appear under [Releases](../../releases); the first public release is being prepared. Requires Android 8.0 or later.
+Offline-first text-to-speech reader for text, PDF, EPUB, DOCX/ODT and web pages. This repository holds **releases and feedback** only, not source code. Android APKs are under [Releases](../../releases). Requires Android 8.0 or later.
 
 No telemetry or analytics. Reading and speech run on the device by default; the network is used when you open a web address or choose a remote speech server, and your device's speech engine has its own privacy policy.
 
